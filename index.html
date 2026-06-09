@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5xL Tube</title>
+  <meta name="description" content="5xL Tube — watch, share and discover videos. A YouTube-style video platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="hdr">
+    <div class="hdr__left">
+      <button class="iconbtn" id="menuBtn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+      <a href="#/" class="logo" aria-label="5xL Tube home">
+        <span class="logo__play"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="#fff" d="M8 5v14l11-7z"/></svg></span>
+        <span class="logo__text">5xL<span>Tube</span></span>
+      </a>
+    </div>
+    <div class="hdr__center">
+      <form class="search" id="searchForm">
+        <input id="searchInput" type="text" placeholder="Search" aria-label="Search" />
+        <button type="submit" class="search__btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M20.49 19l-5.73-5.73A7 7 0 1 0 13.27 14.7L19 20.49zM5 10.5A5.5 5.5 0 1 1 10.5 16 5.51 5.51 0 0 1 5 10.5z"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="hdr__right">
+      <button class="iconbtn" aria-label="Create"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M14 13h-3v3H9v-3H6v-2h3V8h2v3h3zm3-7H3a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h14l4 4V7a1 1 0 0 0-1-1z" transform="translate(0 1)"/></svg></button>
+      <button class="iconbtn" aria-label="Notifications"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6v-5a6 6 0 0 0-5-5.91V4a1 1 0 0 0-2 0v1.09A6 6 0 0 0 6 11v5l-2 2v1h16v-1z"/></svg></button>
+      <span class="avatar avatar--me" title="You">Y</span>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <aside class="side" id="side">
+    <nav class="side__nav" id="sideNav"></nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <!-- View -->
+  <main class="view" id="view"></main>
+
+  <script src="data.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
